@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KVKK Aydınlatma Metni — Kart Kampanya Radarı</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: #1c1c1e;
+    background: #fbfbfd;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .updated { color: #6e6e73; font-size: 0.9rem; margin-bottom: 28px; }
+  h2 {
+    font-size: 1.15rem;
+    margin-top: 36px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e5e5ea;
+    padding-bottom: 6px;
+  }
+  h3 { font-size: 1rem; margin-top: 18px; margin-bottom: 6px; }
+  p { margin: 10px 0; }
+  ul { margin: 10px 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid #e5e5ea;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #f2f2f7; }
+  .note {
+    background: #f2f2f7;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 16px 0;
+    font-size: 0.92rem;
+  }
+  a { color: #0066cc; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e5ea;
+    color: #6e6e73;
+    font-size: 0.85rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0e0e10; color: #f2f2f7; }
+    h2 { border-bottom-color: #2c2c2e; }
+    th, td { border-color: #2c2c2e; }
+    th { background: #1c1c1e; }
+    .note { background: #1c1c1e; }
+    .updated, footer { color: #98989d; }
+    a { color: #4da3ff; }
+  }
+</style>
+</head>
+<body>
+
+<h1>KVKK Kapsamında Aydınlatma Metni</h1>
+<p class="updated">Kart Kampanya Radarı · 6698 Sayılı Kişisel Verilerin Korunması Kanunu Madde 10 uyarınca · Son güncelleme: 13 Temmuz 2026</p>
+
+<p>Bu Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi ile Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca, "Kart Kampanya Radarı" mobil uygulamasını ("Uygulama") kullanan ilgili kişilerin kişisel verilerinin işlenmesine ilişkin olarak bilgilendirilmesi amacıyla hazırlanmıştır.</p>
+
+<h2>1. Veri Sorumlusunun Kimliği</h2>
+<p>Kişisel verileriniz, veri sorumlusu sıfatıyla Uygulamanın geliştiricisi <strong>Ali R.</strong> (şahıs, tüzel kişilik/şirket bulunmamaktadır) tarafından, aşağıda açıklanan amaç ve kapsamda işlenmektedir.</p>
+<p><strong>İletişim:</strong> <a href="mailto:areis1643@gmail.com">areis1643@gmail.com</a></p>
+
+<h2>2. İşlenen Kişisel Veriler</h2>
+<table>
+<tr><th>Veri Kategorisi</th><th>Veri</th><th>Toplanma Koşulu</th></tr>
+<tr><td>Kimlik / İletişim</td><td>Ad-soyad, e-posta adresi</td><td>Google ile giriş tercih edilirse</td></tr>
+<tr><td>İşlem Güvenliği</td><td>Firebase Authentication kullanıcı kimliği (UID)</td><td>Google ile giriş tercih edilirse</td></tr>
+<tr><td>Pazarlama/Bildirim İletişimi (uygulama içi)</td><td>FCM push bildirim token'ı ve seçilen kart programı bildirim abonelikleri</td><td>Bildirim izni verilirse</td></tr>
+<tr><td>Kullanıcı İşlem Verisi</td><td>Favori kampanya listesi</td><td>Giriş yapılmış ve favori eklenmişse</td></tr>
+</table>
+
+<p>Uygulama, kredi kartı numarası, bakiye, harcama veya işlem geçmişi gibi finansal nitelikli veya özel nitelikli kişisel veri talep etmez ve işlemez.</p>
+
+<h2>3. Kişisel Verilerin Toplanma Yöntemi</h2>
+<p>Kişisel veriler, Uygulama üzerinden elektronik ortamda, kullanıcının Google ile giriş yapması, bildirim izni vermesi veya favori işlemi yapması gibi doğrudan kullanıcı etkileşimleri yoluyla otomatik yollarla toplanmaktadır.</p>
+
+<h2>4. Kişisel Verilerin İşlenme Amaçları</h2>
+<ul>
+  <li>Kullanıcı hesabının oluşturulması ve doğrulanması,</li>
+  <li>Favori kampanyaların bulut ortamında (Firebase Firestore) saklanarak birden fazla cihaz arasında senkronize edilmesi,</li>
+  <li>Kullanıcının tercih ettiği kart programlarına ait yeni kampanya duyurularının push bildirim yoluyla iletilmesi,</li>
+  <li>Uygulamanın temel işlevlerinin (kampanya listeleme, filtreleme) sunulması ve teknik olarak sürdürülmesi,</li>
+  <li>Kullanıcı taleplerinin (destek, hesap/veri silme) yanıtlanması.</li>
+</ul>
+
+<h2>5. Kişisel Veri İşlemenin Hukuki Sebepleri</h2>
+<p>Kişisel verileriniz, KVKK'nın 5. maddesinde belirtilen aşağıdaki hukuki sebeplere dayanılarak işlenmektedir:</p>
+<ul>
+  <li><strong>Açık rızanız:</strong> Google ile giriş yapmayı ve/veya push bildirim almayı tercih etmeniz halinde, bu veriler açık rızanıza dayalı olarak işlenir. Bu adımların hiçbiri zorunlu değildir; Uygulama, giriş yapılmadan ve bildirim izni verilmeden de tüm temel işlevleriyle çalışır. Açık rızanızı dilediğiniz zaman, uygulama içi ayarlardan veya bildirim iznini cihaz düzeyinde kapatarak geri çekebilirsiniz.</li>
+  <li><strong>Meşru menfaat:</strong> Uygulamanın teknik olarak çalışabilmesi, hata/performans takibinin (yalnızca teknik altyapı düzeyinde, kişiye özel profil çıkarmayan) yürütülmesi ve kullanıcı taleplerinin yanıtlanması gibi işlemler, veri sorumlusunun meşru menfaatine dayanılarak, temel hak ve özgürlüklerinize zarar vermeyecek ölçüde işlenir.</li>
+</ul>
+<p>Açık rızaya dayalı işlenen veriler ile meşru menfaate dayalı işlenen veriler ayrı hukuki sebeplere tabidir; açık rıza gerektiren adımlar (Google girişi, bildirim izni) kullanıcı onayı olmaksızın etkinleştirilmez.</p>
+
+<h2>6. Kişisel Verilerin Aktarılması</h2>
+<p>Kişisel verileriniz, Uygulamanın teknik altyapısını oluşturan Google LLC'ye ait Firebase / Google Cloud Platform hizmetleri (Firestore, Authentication, Cloud Messaging) aracılığıyla işlenmekte ve barındırılmaktadır. Bu hizmetlere ait sunucular, Google Cloud'un Avrupa Birliği sınırları içindeki europe-west1 (Belçika) bölgesinde konumlanmıştır.</p>
+<div class="note">
+<strong>Yurt dışı aktarım notu:</strong> Google LLC, merkezi Amerika Birleşik Devletleri'nde bulunan bir şirket olduğundan, veri işleyen sıfatıyla Google'a yapılan aktarım, KVKK'nın 9. maddesi anlamında yurt dışına aktarım olarak değerlendirilmektedir. Veriler fiziksel olarak AB (Belçika) sunucularında barındırılsa dahi, hizmet sağlayıcının menşei nedeniyle bu aktarım KVKK kapsamında yurt dışı veri aktarımı sayılır. Bu aktarım, Kişisel Verileri Koruma Kurulu tarafından yeterli korumaya sahip olduğu ilan edilen ülkeler listesi ve/veya Google'ın sunduğu standart sözleşme hükümleri gibi KVKK'nın öngördüğü uygun güvence mekanizmaları çerçevesinde gerçekleştirilir. Verileriniz, Uygulamanın işlevlerini yerine getirmesi dışında hiçbir ticari amaçla üçüncü kişilerle paylaşılmaz veya satılmaz.
+</div>
+
+<h2>7. İlgili Kişi Olarak Haklarınız (KVKK m.11)</h2>
+<p>KVKK'nın 11. maddesi uyarınca, veri sorumlusuna başvurarak aşağıdaki haklara sahipsiniz:</p>
+<ul>
+  <li>Kişisel verinizin işlenip işlenmediğini öğrenme,</li>
+  <li>Kişisel veriniz işlenmişse buna ilişkin bilgi talep etme,</li>
+  <li>Kişisel verilerin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+  <li>Yurt içinde veya yurt dışında kişisel verilerin aktarıldığı üçüncü kişileri bilme,</li>
+  <li>Kişisel verilerin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme,</li>
+  <li>KVKK'nın 7. maddesinde öngörülen şartlar çerçevesinde kişisel verilerin silinmesini veya yok edilmesini isteme,</li>
+  <li>Düzeltme/silme/yok etme işlemlerinin, verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
+  <li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
+  <li>Kişisel verilerin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme.</li>
+</ul>
+
+<h2>8. Başvuru Yöntemi</h2>
+<p>Yukarıda sayılan haklarınızı kullanmak için talebinizi, kimliğinizi tevsik edici bilgilerle birlikte:</p>
+<ul>
+  <li><a href="mailto:areis1643@gmail.com">areis1643@gmail.com</a> adresine e-posta yoluyla, veya</li>
+  <li>Uygulama içi <strong>Ayarlar</strong> bölümünden ilgili talep formunu kullanarak</li>
+</ul>
+<p>iletebilirsiniz. Talebiniz, niteliğine göre en kısa sürede ve en geç yasal azami süre olan 30 gün içinde ücretsiz olarak sonuçlandırılır.</p>
+
+<h2>9. İlgili Diğer Belge</h2>
+<p>Kişisel verilerinizin işlenmesine ilişkin daha detaylı bilgi için <a href="gizlilik-politikasi.html">Gizlilik Politikası</a> belgesini de incelemenizi öneririz.</p>
+
+<footer>
+  Kart Kampanya Radarı — Bağımsız kampanya bilgilendirme uygulaması. Bankalarla resmi bağlantısı yoktur.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gizlilik Politikası — Kart Kampanya Radarı</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: #1c1c1e;
+    background: #fbfbfd;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: #6e6e73;
+    font-size: 0.9rem;
+    margin-bottom: 28px;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin-top: 36px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e5e5ea;
+    padding-bottom: 6px;
+  }
+  p { margin: 10px 0; }
+  ul { margin: 10px 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid #e5e5ea;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #f2f2f7; }
+  .note {
+    background: #f2f2f7;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 16px 0;
+    font-size: 0.92rem;
+  }
+  a { color: #0066cc; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e5ea;
+    color: #6e6e73;
+    font-size: 0.85rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0e0e10; color: #f2f2f7; }
+    h2 { border-bottom-color: #2c2c2e; }
+    th, td { border-color: #2c2c2e; }
+    th { background: #1c1c1e; }
+    .note { background: #1c1c1e; }
+    .updated, footer { color: #98989d; }
+    a { color: #4da3ff; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Gizlilik Politikası</h1>
+<p class="updated">Kart Kampanya Radarı · Son güncelleme: 13 Temmuz 2026</p>
+
+<p>Bu Gizlilik Politikası, "Kart Kampanya Radarı" mobil uygulamasının (bundan sonra "Uygulama" olarak anılacaktır) kullanıcılarına ait hangi verilerin, hangi amaçla ve nasıl işlendiğini açıklamak amacıyla hazırlanmıştır. Uygulamayı indirip kullanarak bu politikayı kabul etmiş olursunuz.</p>
+
+<div class="note">
+Kart Kampanya Radarı; Bonus, Maximum, Paraf, Axess, Bankkart ve World kart programlarına ait güncel kampanyaları tek bir akışta listeleyen bağımsız bir bilgilendirme uygulamasıdır. Uygulama, adı geçen hiçbir banka veya kart programı ile ortak, iş birliği içinde ya da bağlı değildir. Kampanya verileri bankaların herkese açık kampanya sayfalarından otomatik olarak, günde iki kez toplanır; bankaların resmi kanalı veya temsilcisi değildir.
+</div>
+
+<h2>1. Veri Sorumlusu</h2>
+<p>Uygulama, şahıs geliştirici olarak Ali R. tarafından geliştirilip işletilmektedir. Uygulama bir şirket veya tüzel kişilik tarafından değil, gerçek kişi olarak yürütülmektedir. Gizlilik ile ilgili tüm sorularınız için <a href="mailto:areis1643@gmail.com">areis1643@gmail.com</a> adresinden iletişime geçebilirsiniz.</p>
+
+<h2>2. Uygulama Girişsiz de Çalışır</h2>
+<p>Kart Kampanya Radarı'nın tüm temel işlevleri (kampanyaları listeleme, filtreleme, sıralama) hesap oluşturmadan ve giriş yapmadan kullanılabilir. Google ile giriş yapmak tamamen isteğe bağlıdır ve yalnızca favori kampanyaların cihazlar arasında senkronize edilmesini sağlamak için sunulur.</p>
+
+<h2>3. Toplanan Veriler ve Toplama Amaçları</h2>
+<table>
+<tr><th>Veri</th><th>Ne zaman toplanır</th><th>Amaç</th></tr>
+<tr>
+  <td>E-posta adresi, ad-soyad, Firebase Auth kullanıcı kimliği (UID)</td>
+  <td>Yalnızca kullanıcı "Google ile Giriş Yap" seçeneğini kullanırsa</td>
+  <td>Hesabı tanımlamak ve favori kampanyaları bulutta (Firebase Firestore) saklayıp cihazlar arasında senkronize etmek</td>
+</tr>
+<tr>
+  <td>FCM (Firebase Cloud Messaging) push bildirim token'ı</td>
+  <td>Kullanıcı bildirim izni verdiğinde</td>
+  <td>Kullanıcının seçtiği kart programlarına (ör. yalnızca "Bonus" veya yalnızca "World") ait yeni kampanya bildirimlerini göndermek. Bildirim, kart programı bazlı konu (topic) aboneliği üzerinden yönetilir; kullanıcı hangi programlardan bildirim almak istediğini kendisi seçer</td>
+</tr>
+<tr>
+  <td>Favori kampanyalar listesi</td>
+  <td>Kullanıcı giriş yapmışsa ve bir kampanyayı favoriye eklerse</td>
+  <td>Firebase Firestore üzerinde <code>kullanicilar/{uid}</code> dokümanı altında saklanır; kullanıcıya kişisel favori listesini sunmak</td>
+</tr>
+</table>
+
+<p>Giriş yapılmadan kullanılan senaryoda yukarıdaki verilerin hiçbiri toplanmaz; favoriler yalnızca cihaz üzerinde tutulur.</p>
+
+<h2>4. Toplanmayan Veriler</h2>
+<ul>
+  <li>Uygulamada <strong>reklam gösterimi yoktur</strong>, dolayısıyla reklam amaçlı veri işleme yapılmaz.</li>
+  <li>Uygulamada <strong>üçüncü taraf analitik/izleme SDK'sı bulunmaz</strong> (ör. kullanım analitiği, davranışsal profil çıkarımı yapılmaz).</li>
+  <li>Kredi kartı numarası, hesap bilgisi, bakiye, işlem geçmişi gibi finansal veriler Uygulama tarafından hiçbir şekilde talep edilmez veya toplanmaz.</li>
+  <li>Toplanan veriler reklam veya pazarlama amacıyla <strong>üçüncü kişilerle paylaşılmaz veya satılmaz</strong>.</li>
+</ul>
+
+<h2>5. Verilerin Saklandığı Yer ve Altyapı</h2>
+<p>Uygulama, veri altyapısı olarak Google'ın sunduğu Firebase / Google Cloud Platform hizmetlerini (Firestore, Authentication, Cloud Messaging) kullanır. Bu kapsamda Google, "veri işleyen" sıfatıyla hareket eder; sunucular Google Cloud'un Avrupa (europe-west1 / Belçika) bölgesinde barındırılır. Veriler, Google'ın ilgili hizmet şartları ve güvenlik standartları çerçevesinde işlenir.</p>
+
+<h2>6. Saklama Süresi</h2>
+<p>Hesap verileri (e-posta, ad, UID, favoriler, bildirim tercihleri) hesabınız aktif olduğu sürece saklanır. Hesabınızı sildiğinizde veya silme talebinde bulunduğunuzda bu veriler makul bir süre içinde (en geç 30 gün içinde) sistemlerden kalıcı olarak silinir. FCM bildirim token'ı, bildirimleri kapattığınızda veya uygulamayı uzun süre kullanmadığınızda geçersiz hale gelir ve düzenli olarak temizlenir.</p>
+
+<h2>7. Hesap ve Veri Silme</h2>
+<p>Hesabınızı ve ilişkili tüm verilerinizi silmek için:</p>
+<ul>
+  <li>Uygulama içinde <strong>Ayarlar → Hesabı Sil</strong> yolunu kullanarak doğrudan talep oluşturabilirsiniz, veya</li>
+  <li><a href="mailto:areis1643@gmail.com">areis1643@gmail.com</a> adresine e-posta göndererek silme talebinde bulunabilirsiniz.</li>
+</ul>
+<p>Çıkış yapmak (oturumu kapatmak) hesabınızı silmez; yalnızca cihazınızdaki oturumu sonlandırır.</p>
+
+<h2>8. Çocukların Gizliliği</h2>
+<p>Uygulama, çocuklara yönelik olarak tasarlanmamıştır ve bilerek 13 yaşın altındaki çocuklardan veri toplamaz. Uygulamanın hedef kitlesi, banka kartı sahibi olabilecek yetişkin kullanıcılardır.</p>
+
+<h2>9. Veri Güvenliği</h2>
+<p>Veri aktarımları şifreli bağlantılar (HTTPS/TLS) üzerinden yapılır. Firebase Authentication ve Firestore erişim kuralları, kullanıcıların yalnızca kendi verilerine erişebilmesini sağlayacak şekilde yapılandırılmıştır.</p>
+
+<h2>10. Bu Politikadaki Değişiklikler</h2>
+<p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli değişiklikler olması halinde, güncelleme tarihi bu sayfanın üst kısmında belirtilir ve mümkün olduğunda uygulama içi bir bildirimle kullanıcılara duyurulur. Politikayı düzenli aralıklarla gözden geçirmenizi öneririz.</p>
+
+<h2>11. İletişim</h2>
+<p>Gizlilik politikası, verilerinizin işlenmesi veya silme talepleriniz ile ilgili tüm sorularınız için: <a href="mailto:areis1643@gmail.com">areis1643@gmail.com</a></p>
+
+<footer>
+  Kart Kampanya Radarı — Bağımsız kampanya bilgilendirme uygulaması. Bankalarla resmi bağlantısı yoktur.<br>
+  İlgili belge: <a href="kvkk-aydinlatma.html">KVKK Aydınlatma Metni</a>
+</footer>
+
+</body>
+</html>
